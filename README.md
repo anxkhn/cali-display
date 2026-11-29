@@ -2,7 +2,7 @@
 
 A heavy display face with irregular, rounded letterforms.
 
-**Demo:** [anxkhn.github.io/cali-display](https://anxkhn.github.io/cali-display/)
+**Demo:** [labs.anaskhan.me/cali-display](https://labs.anaskhan.me/cali-display/)
 
 <p align="center">
   <img src="demo/01-specimen.jpg" alt="Cali Display specimen" width="100%">
@@ -102,7 +102,7 @@ jsDelivr:
 https://cdn.jsdelivr.net/gh/anxkhn/cali-display@main/fonts/CaliDisplay-Regular.woff2
 ```
 
-Type in it at [anxkhn.github.io/cali-display](https://anxkhn.github.io/cali-display/).
+Type in it at [labs.anaskhan.me/cali-display](https://labs.anaskhan.me/cali-display/).
 
 ---
 
