@@ -1,0 +1,15 @@
+# Cali Display
+
+> A heavy, irregular 128-glyph display typeface drawn from scratch by Anas Khan with alternating double-A ligatures and an interactive browser type specimen.
+
+## Links
+- Live specimen & tester: https://labs.anaskhan.me/cali-display/
+- GitHub: https://github.com/anxkhn/cali-display
+- License: SIL Open Font License 1.1
+- Author: Anas Khan (https://anaskhan.me | https://labs.anaskhan.me)
+
+## Features
+- 128 characters covering uppercase, lowercase, numerals, and symbols.
+- OpenType alternating double-A ligature and `ss01` stylistic set for logo A and swashed B.
+- Downloadable in TTF, OTF, and WOFF2, plus instant PNG and SVG text export from the browser tester.
+- Embeddable via jsDelivr: `https://cdn.jsdelivr.net/gh/anxkhn/cali-display@main/fonts/CaliDisplay-Regular.woff2`
